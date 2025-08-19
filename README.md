@@ -1,69 +1,85 @@
-# React + TypeScript + Vite
+🏆 React + TypeScript 30-Day Challenge
+🔹 Week 1: Basics of React + TypeScript (Days 1–7)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Goal: Understand TypeScript with React, components, props, and state.
 
-Currently, two official plugins are available:
+Day 1: Create a simple Hello World component in React + TS. Learn how to type props.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Day 2: Build a Counter App with useState (typed state).
 
-## Expanding the ESLint configuration
+Day 3: Create a To-Do List where each todo has a typed interface { id: number; text: string; completed: boolean }.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Day 4: Practice props & children. Make a Card component with typed props.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Day 5: Build a Reusable Button component with strict prop types (variant: "primary" | "secondary").
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+Day 6: Add events: Form with input + button. Type the onChange and onSubmit events.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Day 7: Create a small Calculator app using useState + TypeScript types.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+🔹 Week 2: State Management & Hooks (Days 8–14)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Goal: Learn hooks, context, and side effects.
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Day 8: Use useEffect to fetch data from a public API (e.g., JSONPlaceholder) and type the response.
+
+Day 9: Add loading/error states to the API fetch.
+
+Day 10: Learn Context API. Create a Theme Context (light/dark mode) with TypeScript.
+
+Day 11: Create a User Context (store user info: { id, name, email }).
+
+Day 12: Combine multiple contexts (Theme + User).
+
+Day 13: Build a Stopwatch App using useRef.
+
+Day 14: Build a Custom Hook (useLocalStorage<T>) to save data locally.
+
+🔹 Week 3: Routing, Forms & Advanced Types (Days 15–21)
+
+Goal: Learn React Router, forms, and TypeScript utilities.
+
+Day 15: Install and use React Router. Create Home, About, and Contact pages.
+
+Day 16: Add Dynamic Routes (e.g., /user/:id) with typed params.
+
+Day 17: Create a Form with validation (using useState + TypeScript).
+
+Day 18: Use a library like React Hook Form with TypeScript.
+
+Day 19: Add form validation with Yup/Zod.
+
+Day 20: Build a Multi-Step Form (typed props for each step).
+
+Day 21: Learn Discriminated Unions. Create a Notification System with types like { type: "success" | "error" | "info"; message: string }.
+
+🔹 Week 4: Advanced Features & Mini Projects (Days 22–30)
+
+Goal: Learn patterns, optimizations, and build mini-projects.
+
+Day 22: Learn React Query (TanStack) with TypeScript for API data.
+
+Day 23: Add pagination & search to your API project.
+
+Day 24: Learn Performance Optimization (React.memo, useCallback, useMemo).
+
+Day 25: Create a Drag-and-Drop To-Do App (with react-beautiful-dnd).
+
+Day 26: Use charts library (e.g., recharts) with TypeScript to display data.
+
+Day 27: Learn Error Boundaries in React with TypeScript.
+
+Day 28: Build a Mini E-Commerce UI (products, cart, checkout page).
+
+Day 29: Deploy your app to Vercel/Netlify.
+
+Day 30 (Final Project):
+Build a Chat App UI with React + TypeScript:
+
+Sidebar with users
+
+Chat window with messages
+
+Input box with send button
+
+Use Context for global state
